@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jadwal Harian Santri</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="C:\pelajaran koding (python)\repo-belajar-html\tugas\tugas-3\style.css"
+  rel="stylesheet"/>
+</head>
+<body class="body">
+  <header id="page-header">
+  <img class="logo" src="data:image/png;base64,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" alt="logo HSI">
+  <h1 class="judul">Jadwal Harian Santri</h1>
+  <h5 class="keterangan">Pekan ini: Materi HTML & CSS</h5>
+<hr />
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="jadwal.html" class="active">Jadwal</a></li>
+          <li><a href="galeri.html" >Galeri</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <hr />
+    </header>
+  <!-- Box tabel -->
+  <div class="box-tabel">
+    <h3 class="section-title">Jadwal Kegiatan Belajar</h3>
+    <table class="schedule">
+      <thead>
+        <tr>
+          <th colspan="2">Waktu</th>
+          <th rowspan="2">Hari</th>
+          <th rowspan="2">Kegiatan</th>
+        </tr>
+        <tr>
+          <th>Mulai</th>
+          <th>Selesai</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>08:00</td>
+          <td>10:00</td>
+          <td>Senin</td>
+          <td>Belajar HTML 3 Dasar</td>
+        </tr>
+        <tr>
+          <td>10:00</td>
+          <td>10:30</td>
+          <td>senin</td>
+          <td>ISTIRAHAT (Snack & Shalat Dhuha)</td>
+        </tr>
+        <tr>
+          <td>10:30</td>
+          <td>12:00</td>
+          <td>Senin</td>
+          <td>Latihan Praktikum HTML Table</td>
+        </tr>
+        <tr>
+          <td>14:00</td>
+          <td>16:00</td>
+          <td>Selasa</td>
+          <td>Pelajaran Web Dasar (Teori CSS & Box Model)</td>
+        </tr>
+        <tr>
+          <td>16:00</td>
+          <td>16:45</td>
+          <td>Selasa</td>
+          <td>Olahraga (Renang)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

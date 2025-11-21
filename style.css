@@ -1,0 +1,437 @@
+.body {
+  background: #abc8e6; /* fallback for old browsers */ /* fallback for old browsers */
+  font-family: "Streetbrush", sans-serif;
+  /* ganti font jadi Poppins, kalau gagal pakai sans-serif */
+}
+
+.section-title {
+  padding-left: 10px; /* kasih jarak teks dari kiri biar nggak nempel garis */
+  border-left: 4px solid #eef208; /* bikin garis tebal di kiri (aksen) */
+}
+
+.logo {
+  display: block; /* biar bisa diposisikan (default img = inline) */
+  margin: 20px auto; /* auto = rata tengah horizontal, 20px jarak atas bawah */
+  max-width: 100px; /* batasi lebar maksimum logo */
+}
+
+.judul {
+  color: #ffffff;
+  text-shadow: #fff 0px 0px 5px, #ab0e0e 0px 0px 10px, #fff 0px 0px 15px,
+    #ff2d95 0px 0px 20px, #ff2d95 0px 0px 30px, #ff2d95 0px 0px 40px,
+    #ff2d95 0px 0px 50px, #ff2d95 0px 0px 75px;
+  color: #ffffff; /* warna teks biru */
+  text-align: center; /* rata tengah teks */
+}
+
+.keterangan {
+  text-align: center; /* teks rata tengah */
+  color: black; /* warna hitam */
+}
+
+.box {
+  margin: 20px auto; /* kasih jarak 20px atas-bawah, auto kiri-kanan = ketengah */
+  width: 80%; /* lebar box 80% dari layar */
+  padding: 10px; /* jarak isi dari tepi box */
+  border: 1px solid wheat; /* garis tipis abu di sekeliling box */
+  border-radius: 10px; /* sudut box melengkung */
+  background-color: white; /* latar belakang putih */
+  box-shadow: 0 4px 8px rgb(2, 2, 222);
+  /* 0 = agar bayangan nya tidak pindah 4px = bayangan kebawah 4px 5px = blur 5px */
+}
+
+.avatar {
+  width: 100px; /* lebar foto */
+  height: 100px; /* tinggi foto, sama dengan width → bentuk bulat */
+  object-fit: cover; /* foto dipotong biar penuh tanpa distorsi */
+  border-radius: 50%; /* bulat sempurna */
+  border: 1px solid #7a7ab9;
+}
+
+.hr {
+  width: 80%; /* garis horizontal setengah lebar halaman */
+  margin: 15px auto; /* rata tengah + jarak 15px atas bawah */
+  border: none; /* hilangkan border default <hr> */
+  height: 1px; /* ketebalan garis */
+  background-color: #ffffff; /* warna biru */
+  border-radius: 5px;
+  text-shadow: #fff 0px 0px 5px, #ab0e0e 0px 0px 10px, #fff 0px 0px 15px,
+    #ff2d95 0px 0px 20px, #ff2d95 0px 0px 30px, #ff2d95 0px 0px 40px,
+    #ff2d95 0px 0px 50px, #ff2d95 0px 0px 75px;
+}
+
+.back-link {
+  display: inline-block; /* biar bisa diatur margin, hover dsb */
+  margin-top: 20px; /* jarak ke atas */
+  color: #3700ff; /* teks biru */
+  text-decoration: none; /* hilangkan garis bawah default link */
+  font-weight: 500; /* agak tebal */
+}
+
+.back-link:hover {
+  text-decoration: underline; /* pas hover muncul garis bawah */
+}
+
+.main-nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex; /* Menggunakan Flexbox untuk menyusun item secara horizontal */
+  justify-content: center; /* Rata tengah item */
+  gap: 10px; /* Jarak antar item */
+  flex-wrap: wrap; /* Memungkinkan item turun baris jika tidak muat */
+}
+.main-nav a {
+  display: block;
+  padding: 8px 15px;
+  border: 1px solid var(--border);
+  color: #333;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+.main-nav a:hover,
+.main-nav a.active {
+ background-color: var(--brand);   /* Ganti warna background jadi warna utama (brand color) */
+  color: var(--brand-ink);          /* Ganti warna teks jadi warna tinta dari tema (kontras dengan brand) */
+  border-color: var(--brand);       /* Ganti warna border biar sama kayak warna brand */
+}
+
+
+
+.nav-link:hover {
+  background-color: #2f00ff; /* pas hover agak gelap */
+}
+
+.nav-link.active {
+  background-color: #3700ff; /* menu aktif biru */
+  color: rgb(255, 255, 255);
+  border-color: #3700ff;
+}
+
+/* -------------------- TABEL JADWAL -------------------- */
+.box-tabel {
+  margin: 20px auto; /* kasih jarak 20px atas-bawah, auto kiri-kanan = ketengah */
+  width: 80%; /* lebar box 80% dari layar */
+  padding: 10px; /* jarak isi dari tepi box */
+  border: 1px solid wheat; /* garis tipis abu di sekeliling box */
+  border-radius: 10px; /* sudut box melengkung */
+  background-color: white; /* latar belakang putih */
+  box-shadow: 0 4px 8px rgb(2, 2, 222);
+  overflow-x: auto;
+}
+.schedule {
+  width: 100%; /* Lebar penuh */
+  border-collapse: collapse; /* Hilangkan jarak antar garis tabel */
+  margin-top: 15px; /* Jarak atas */
+  font-size: 14px;
+  overflow: unset; /* Ukuran huruf isi tabel */
+}
+
+.schedule th,
+.schedule td {
+  border: 1px solid black; /* Garis batas antar sel */
+  padding: 10px; /* Jarak isi dari tepi sel */
+  text-align: center; /* Isi teks di tengah */
+}
+
+.schedule thead th {
+  background-color: #3700ff; /* Warna latar header tabel (biru) */
+  color: white; /* Warna teks header putih */
+  font-weight: 600; /* Tebalkan teks header */
+}
+
+.schedule tbody tr:hover {
+  background-color: #ffffff;
+  overflow-x: auto; /* Efek saat baris di-hover */
+}
+
+/*  -------------------- GALERI --------------------  */
+.galeri-grid {
+  margin: 20px auto; /* Tengah + jarak atas-bawah */
+  width: 80%; /* Lebar 80% dari layar */
+  padding: 10px; /* Jarak isi ke tepi */
+  border: 1px solid; /* Garis tipis di tepi */
+  border-radius: 10px; /* Sudut melengkung */
+  background-color: #ffffff; /* Latar putih */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Bayangan lembut */
+}
+.galery-flex {
+  display: flex;
+  flex-wrap: wrap; /* Wajib agar item bisa turun baris */
+  gap: 15px;
+  margin-top: 15px;
+  /* ganti negative margin supaya tidak menyebabkan overflow/ruang kanan */
+  padding: 7.5px;
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+/* ...existing code... */
+.card {
+  /* --- PROPERTI FLEXBOX RINCI (DETAIL) --- */
+  /* flex-grow: 1 -> Memungkinkan item Tumbuh (memperluas) untuk mengisi ruang kosong yang tersisa. */
+  flex-grow: 1;
+  /* flex-shrink: 0 -> Mencegah item Menyusut di bawah ukuran dasarnya (220px). */
+  flex-shrink: 0;
+  /* flex-basis: 220px -> Lebar Awal (Dasar) yang diinginkan item. */
+  /* Jika container cukup lebar, akan ada minimal 220px, lalu item tumbuh mengisi sisa ruang. */
+  flex-basis: 220px;
+  /* -------------------------------------- */
+
+  width: 80%; /* tetap untuk mobile; atur di media query untuk desktop/tablet */
+  margin: 0; /* gunakan gap dari parent, jangan margin di card */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+.card img {
+  width: 100%; /* Penuhi card */
+  height: 140px; /* Tinggi gambar tetap */
+  object-fit: cover; /* Potong biar proporsional */
+}
+.card img {
+  width: 100%; /* Gambar isi penuh card */
+  height: 140px;
+  object-fit: cover; /* Potong gambar agar proporsional */
+}
+
+.card p {
+  padding: 10px; /* Jarak teks dari tepi */
+  font-size: 14px; /* Ukuran teks */
+  color: #000000; /* Warna teks abu gelap */
+}
+
+.card:hover {
+  transform: translateY(-6px); /* Card naik sedikit saat hover */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* Bayangan makin tegas */
+}
+
+/* -------------------- VIDEO -------------------- */
+.video-wrapper {
+  margin: 25px auto; /* Tengah + jarak atas bawah */
+  background: #fff; /* Latar putih */
+  border-radius: 12px; /* Sudut melengkung */
+  padding: 2px; /* Jarak dalam tipis */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Bayangan halus */
+  text-align: center; /* Rata tengah */
+  width: 80%;
+}
+
+.video-wrapper iframe {
+  width: 80%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Bayangan halus */ /* Lebar penuh di dalam box */
+  max-width: 600px; /* Batas maksimum */
+  height: 340px; /* Tinggi video */
+  border-radius: 10px; /* Sudut video melengkung */
+  border: none; /* Hilangkan garis tepi */
+}
+
+/* -------------------- FORM -------------------- */
+.form-section {
+  background: #c79595;
+  padding: 20px; /* Jarak isi */
+  margin: 30px auto; /* Tengah + jarak luar */
+  width: 80%; /* Lebar 80% layar */
+  border-radius: 10px; /* Sudut membulat */
+  max-width: 700px; /* Batas lebar form */
+  box-shadow: 0 4px 10px rgba(149, 105, 187, 0.1); /* Bayangan lembut */
+}
+/* Biar form gak keluar dari wadah */
+.form-section form {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Perbaiki layout group radio, checkbox, dan tombol */
+.radio-group,
+.checkbox-group,
+.form-buttons {
+  width: auto; /* jangan full 100% */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px; /* kasih jarak antar item */
+}
+
+.radio-group label,
+.checkbox-group label {
+  width: auto; /* biar gak maksa 100% */
+}
+
+/* Supaya input dan textarea gak keluar */
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tombol biar tetep di dalam box */
+.form-buttons {
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+
+.form-section h3 {
+  margin-bottom: 10px; /* Jarak bawah judul */
+  color: #000000; /* Warna hitam */
+  font-size: 1.5rem; /* Ukuran besar */
+  text-align: center; /* teks rata tengah */
+  color: black; /* warna hitam */
+}
+
+.form-section p {
+  margin-bottom: 20px; /* Jarak bawah paragraf */
+  color: #000000; /* Warna teks hitam */
+  text-align: center; /* teks rata tengah */
+}
+
+form {
+  display: block; /* Elemen tampil sebagai blok */
+}
+
+form > * {
+  display: block; /* Setiap elemen turun ke bawah */
+  width: 100%; /* Lebar penuh */
+  margin-bottom: 12px; /* Jarak antar elemen */
+}
+
+label {
+  font-weight: 500; /* Label agak tebal */
+  margin: 10px 0 5px; /* Jarak atas-bawah label */
+}
+
+input,
+select,
+textarea {
+  padding: 10px; /* Jarak dalam input */
+  border: 1px solid #e7dddd; /* Garis tepi lembut */
+  border-radius: 8px; /* Sudut melengkung */
+  font-size: 14px; /* Ukuran teks */
+  transition: all 0.3s ease; /* Efek halus saat fokus */
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #000000; /* Warna garis hitam saat fokus */
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* Efek cahaya fokus */
+  outline: none; /* Hilangkan outline biru default */
+}
+
+.radio-group label,
+.checkbox-group label {
+  display: inline-block; /* Label sejajar */
+  margin-right: 10px; /* Jarak antar opsi */
+}
+
+.radio-group,
+.checkbox-group {
+  margin: 8px 0; /* Jarak atas bawah antar grup */
+}
+
+textarea {
+  resize: vertical; /* Bisa ubah tinggi saja */
+}
+
+.form-buttons {
+  text-align: right; /* Tombol di kanan */
+  margin-top: 15px; /* Jarak atas tombol */
+}
+
+.form-buttons button {
+  margin-right: 10px; /* Jarak antar tombol */
+}
+
+.reset-btn,
+.submit-btn {
+  padding: 10px 18px; /* Ukuran tombol */
+  border: none; /* Hilangkan garis */
+  border-radius: 8px; /* Sudut membulat */
+  cursor: pointer; /* Ubah cursor jadi tangan */
+  font-size: 14px; /* Ukuran teks tombol */
+  transition: all 0.3s ease; /* Efek halus hover */
+}
+
+.reset-btn {
+  background: #ffffff; /* Tombol reset putih */
+  color: #000000; /* Teks hitam */
+}
+
+.reset-btn:hover {
+  background: #bac5c5; /* Abu saat hover */
+}
+
+.submit-btn {
+  background: #0004ff; /* Tombol kirim biru */
+  color: #ffffff; /* Teks putih */
+}
+
+.submit-btn:hover {
+  background: #00a2ff; /* Biru muda saat hover */
+}
+/* MEDIA QUERY: Mengubah tata letak navigasi menjadi 1 kolom di layar kecil (Mobile) */
+/* MEDIA QUERY: Mengubah tata letak navigasi menjadi 1 kolom di layar kecil (Mobile) */
+@media (max-width: 600px) {
+  .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .main-nav li {
+    width: 100%;
+  }
+  .main-nav a {
+    padding: 10px;
+  }
+  .form-section {
+    width: 90%;
+    padding: 15px;
+  }
+  
+  /* --- PERUBAHAN UTAMA DI SINI --- */
+  .radio-group,
+  .checkbox-group {
+    /* Mengubah flex-direction menjadi row (atau menghapus flex-direction: column;) */
+    /* Menggunakan flex-wrap: wrap agar opsi bisa turun baris jika terlalu banyak */
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    align-items: center;
+    gap: 15px; /* Menambah jarak antar opsi */
+  }
+  
+  /* Opsional: Sejajarkan input dan teks label agar rapi */
+  .radio-group label,
+  .checkbox-group label {
+    display: flex; /* Menggunakan flexbox untuk elemen di dalam label */
+    align-items: center; /* Sejajarkan secara vertikal */
+    margin-right: 0; /* Hilangkan margin-right yang ada jika menggunakan gap */
+  }
+
+  /* Opsional: Kasih jarak sedikit antara input dan teks label */
+  .radio-group input[type="radio"],
+  .checkbox-group input[type="checkbox"] {
+    margin-right: 5px; 
+    width: auto; /* Pastikan input tidak mengambil lebar penuh */
+  }
+  /* ------------------------------- */
+
+  .form-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .form-buttons button {
+    width: 100%;
+  }
+}
